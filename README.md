@@ -21,6 +21,12 @@ The Orchestrator bridges the gap between infrastructure and education. By using 
 The project includes a dedicated health-check utility to ensure training environment stability:
 * **`scripts/health_check.py`**: Monitors the operational status of lab containers and provides instant feedback for troubleshooting.
 
+## 🌐 Self-Service Portal (OliveTin)
+To support non-technical instructors, this project includes an **OliveTin** configuration. This allows for a web-based "one-click" management system:
+* **Start Lab**: Triggers the Python orchestrator to deploy the Ansible-managed Docker container.
+* **Health Check**: Executes the QA monitoring script to verify lab status.
+* **Reset**: Stops and cleans up the environment instantly.
+
 ## 🚀 Getting Started
 To deploy a new training instance, execute the orchestrator:
 `python3 scripts/orchestrator.py start`

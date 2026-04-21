@@ -1,0 +1,15 @@
+actions:
+  - title: "🚀 Start Training Lab"
+    icon: "&#128640;"
+    shell: "python3 scripts/orchestrator.py start"
+    timeout: 30
+
+  - title: "🧹 Reset/Stop Training Lab"
+    icon: "&#128647;"
+    shell: "python3 scripts/orchestrator.py stop"
+    timeout: 10
+
+  - title: "🔍 Run Lab Health Check"
+    icon: "&#128269;"
+    shell: "python3 scripts/health_check.py"
+    timeout: 5
