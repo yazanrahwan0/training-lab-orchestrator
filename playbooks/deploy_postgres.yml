@@ -1,0 +1,14 @@
+---
+- name: Deploy Vulnerable Training Lab
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Start Vulnerable Postgres Container
+      community.docker.docker_container:
+        name: student-db-lab
+        image: postgres:9.6
+        state: started
+        published_ports:
+          - "5432:5432"
+        env:
+          POSTGRES_PASSWORD: "veryweakpassword123"
