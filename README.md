@@ -1,18 +1,21 @@
-# 🛡️ IT-Security Training Lab Orchestrator
+# 🛡️ Training Lab Orchestrator
 
-A DevOps-focused tool designed to automate the deployment of vulnerable training environments. 
+This repository is a Proof of Concept (PoC) for an automated IT-Security training environment, directly aligned with the infrastructure requirements for the Trainingscenter role.
 
-## 🏗️ Architecture
-This project uses **Python** to orchestrate **Ansible** playbooks, which in turn manage **Docker** containers. This mirrors the infrastructure used in modern training centers for automated "Capture The Flag" (CTF) labs.
+## 🚀 Key Features
+* **Automated Deployment:** Uses **Ansible** to programmatically spin up training labs.
+* **Python Orchestration:** A custom **Python**-based CLI to manage lab lifecycles (start/stop).
+* **Database Infrastructure:** Configures and deploys **PostgreSQL** instances for student exercises.
+* **OliveTin Integration:** Designed to be compatible with **OliveTin** for simple, web-based action triggers.
 
-## 🛠️ Key Technologies
-- **Automation:** Ansible (Configuration Management)
-- **Programming:** Python 3 (CLI Orchestration)
-- **Infrastructure:** Docker (Containerization)
-- **Target DB:** PostgreSQL 9.6 (Vulnerable Version)
-- **Interface:** OliveTin-ready commands
+## 🛠️ Tech Stack
+* **Programming:** Python 3
+* **Automation:** Ansible
+* **Containerization:** Docker
+* **Database:** PostgreSQL
+* **Documentation:** Technical Troubleshooting Guide
 
-## 🎯 Project Goals
-1. Provide a "one-click" setup for students to practice SQL Injection.
-2. Ensure repeatable and clean environments for every training session.
-3. Demonstrate a structured, infrastructure-as-code approach to educational tech.
+## 📁 Project Structure
+* `playbooks/`: Ansible configuration for infrastructure setup.
+* `scripts/`: Python orchestration logic.
+* `docs/`: Troubleshooting and support materials for training environments.
