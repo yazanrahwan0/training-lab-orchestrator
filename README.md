@@ -17,6 +17,11 @@ The Orchestrator bridges the gap between infrastructure and education. By using 
 * `playbooks/`: Ansible configuration for infrastructure setup.
 * `docs/`: Technical support and troubleshooting documentation for training environments.
 
+## 🛡️ Quality Assurance & Monitoring
+The project includes a dedicated health-check utility to ensure training environment stability:
+* **`scripts/health_check.py`**: Monitors the operational status of lab containers and provides instant feedback for troubleshooting.
+
 ## 🚀 Getting Started
 To deploy a new training instance, execute the orchestrator:
 `python3 scripts/orchestrator.py start`
+
